@@ -233,6 +233,8 @@ const featureSections = {
       '/pictures/indoor/dining/2-dining.jpg',
       '/pictures/kitchen/12-kitchen.jpg',
       '/pictures/kitchen/11-kitchen-coffee2.jpg',
+      '/pictures/kitchen/8-kitchen.jpg',
+      '/pictures/kitchen/13-kitchen.jpg',
     ],
     imageAlts: [
       'Fully equipped kitchen at Casa Del Mare with granite counters',
@@ -240,6 +242,8 @@ const featureSections = {
       'Dining table setup for family meals',
       'Open kitchen and living layout view',
       'Coffee station in the Casa Del Mare kitchen',
+      'Kitchen view',
+      'Kitchen view',
     ],
     bgColor: 'from-[#fbf5ed] to-[#f4f9fb]',
     accentColor: 'text-[#6b7f91]',
