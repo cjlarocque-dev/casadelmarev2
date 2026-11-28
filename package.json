@@ -4,9 +4,11 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "prebuild": "npm run validate:links",
     "build": "next build --webpack",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "validate:links": "node scripts/validate-assets-and-links.mjs"
   },
   "dependencies": {
     "lg-thumbnail": "^1.2.1",

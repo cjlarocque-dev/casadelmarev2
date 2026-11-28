@@ -244,7 +244,6 @@ const desktopNavLinks = [
   { href: '#host-story', label: 'Host Story' },
   { href: '#explore-area', label: 'Explore' },
   { href: '/casadelmare/facts', label: 'Property Facts' },
-  { href: '/casadelmare/availability', label: 'Availability' },
   { href: '/casadelmare/book-now', label: 'Book Now' },
 ];
 
