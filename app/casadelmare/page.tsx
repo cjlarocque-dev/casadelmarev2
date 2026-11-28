@@ -837,7 +837,6 @@ export default function Home() {
           />
         </div>
         <div className="relative mx-auto max-w-4xl text-center text-white">
-          <p className="text-sm uppercase tracking-[0.35em] text-[#eedccd]">Final CTA</p>
           <h2 className={`${headlineFont.className} mt-4 text-5xl md:text-7xl`}>Ready to Visit?</h2>
           <p className="mt-6 text-2xl leading-relaxed text-white/90">
             Experience paradise at Casa Del Mare. Send us a booking inquiry today!
