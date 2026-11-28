@@ -914,6 +914,14 @@ export default function Home() {
             >
               {property.email}
             </a>
+            <a
+              href="https://www.facebook.com/61575476859001/"
+              target="_blank"
+              rel="noreferrer"
+              className="mt-2 block text-sm leading-7 text-slate-600 transition hover:text-[#395066]"
+            >
+              Facebook
+            </a>
           </div>
         </div>
 
