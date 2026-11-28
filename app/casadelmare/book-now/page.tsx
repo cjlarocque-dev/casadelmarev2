@@ -221,7 +221,7 @@ export default function BookNowPage() {
         <section
           className="relative overflow-hidden"
           style={{
-            backgroundImage: 'url(/pictures/general/05-sunset.jpg)',
+            backgroundImage: 'url(/pictures/outdoor/beach/1-beach-sunset.jpg)',
             backgroundSize: 'cover',
             backgroundPosition: 'center',
           }}

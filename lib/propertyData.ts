@@ -72,60 +72,60 @@ export const hostStory = [
 
 export const gallery = [
   // Exterior & Aerial Views
-  { url: 'pictures/cdm-front.jpg', alt: 'Front of house', category: 'Exterior' },
-  { url: 'pictures/cdm-front-porch.jpg', alt: 'Front porch', category: 'Exterior' },
-  { url: 'pictures/DJI_20260327190330_0155_D.jpg', alt: 'Aerial view of property', category: 'Aerial' },
-  { url: 'pictures/DJI_20260327190335_0156_D.jpg', alt: 'Aerial property overview', category: 'Aerial' },
-  { url: 'pictures/DJI_20260327192303_0166_D.jpg', alt: 'Aerial waterfront view', category: 'Aerial' },
-  { url: 'pictures/DJI_20260327192428_0168_D.jpg', alt: 'Aerial property perspective', category: 'Aerial' },
+  { url: 'pictures/general/3-general-house-front.jpg', alt: 'Front of house', category: 'Exterior' },
+  { url: 'pictures/outdoor/front-deck/1-front-deck.jpg', alt: 'Front porch', category: 'Exterior' },
+  { url: 'pictures/aerial/1-aerial.jpg', alt: 'Aerial view of property', category: 'Aerial' },
+  { url: 'pictures/aerial/2-aerial.jpg', alt: 'Aerial property overview', category: 'Aerial' },
+  { url: 'pictures/aerial/3-aerial.jpg', alt: 'Aerial waterfront view', category: 'Aerial' },
+  { url: 'pictures/aerial/4-aerial.jpg', alt: 'Aerial property perspective', category: 'Aerial' },
   
   // Living Spaces
-  { url: 'pictures/cdm-living-room.jpg', alt: 'Living room', category: 'Interior' },
-  { url: 'pictures/cdm-living-room-2.jpg', alt: 'Living room view', category: 'Interior' },
-  { url: 'pictures/living roo.jpeg', alt: 'Living room seating', category: 'Interior' },
-  { url: 'pictures/cdm-kitchen.jpg', alt: 'Kitchen', category: 'Interior' },
-  { url: 'pictures/cdm-dining.jpg', alt: 'Dining area', category: 'Interior' },
-  { url: 'pictures/dining room table-landscape.JPG', alt: 'Dining room table', category: 'Interior' },
+  { url: 'pictures/indoor/living-room/1-living-room.jpg', alt: 'Living room', category: 'Interior' },
+  { url: 'pictures/indoor/living-room/2-living-room.jpg', alt: 'Living room view', category: 'Interior' },
+  { url: 'pictures/indoor/living-room/3-living-room-beachhouse.jpg', alt: 'Living room seating', category: 'Interior' },
+  { url: 'pictures/kitchen/1-kitchen.jpg', alt: 'Kitchen', category: 'Interior' },
+  { url: 'pictures/indoor/dining/1-dining.jpg', alt: 'Dining area', category: 'Interior' },
+  { url: 'pictures/indoor/dining/2-dining.jpg', alt: 'Dining room table', category: 'Interior' },
   
   // Bedrooms
-  { url: 'pictures/cdm-mbr.jpg', alt: 'Master bedroom', category: 'Bedrooms' },
-  { url: 'pictures/cdm-mbr-desk.jpg', alt: 'Master bedroom desk area', category: 'Bedrooms' },
-  { url: 'pictures/bedroom beige-landscape.JPG', alt: 'Beige bedroom', category: 'Bedrooms' },
-  { url: 'pictures/bedroom-sailboat-color-adjusted.jpg', alt: 'Sailboat themed bedroom', category: 'Bedrooms' },
-  { url: 'pictures/turtle-bedroom-color-adjusted.jpg', alt: 'Turtle themed bedroom', category: 'Bedrooms' },
-  { url: 'pictures/cdm-bunkroom.jpg', alt: 'Bunk room', category: 'Bedrooms' },
+  { url: 'pictures/bedrooms/master/1-master.jpg', alt: 'Master bedroom', category: 'Bedrooms' },
+  { url: 'pictures/bedrooms/master/2-master.jpg', alt: 'Master bedroom detail', category: 'Bedrooms' },
+  { url: 'pictures/bedrooms/guest-front/1-guest-front.jpg', alt: 'Guest bedroom', category: 'Bedrooms' },
+  { url: 'pictures/bedrooms/guest-front-mural/1-guest-front-mural.jpg', alt: 'Guest bedroom with mural', category: 'Bedrooms' },
+  { url: 'pictures/bedrooms/guest-ensuite/1-guest-ensuite.jpg', alt: 'Guest bedroom with ensuite', category: 'Bedrooms' },
+  { url: 'pictures/bedrooms/bunkroom/1-bunkroom.jpg', alt: 'Bunk room', category: 'Bedrooms' },
   
   // Game Room & Entertainment
-  { url: 'pictures/cdm-gameroom.jpg', alt: 'Game room', category: 'Entertainment' },
-  { url: 'pictures/games.jpeg', alt: 'Game room games', category: 'Entertainment' },
+  { url: 'pictures/indoor/game-room/1-game-room.jpg', alt: 'Game room', category: 'Entertainment' },
+  { url: 'pictures/indoor/game-room/2-game-room.jpg', alt: 'Game room games', category: 'Entertainment' },
   
   // Outdoor Spaces
-  { url: 'pictures/cdm-deck.jpg', alt: 'Main deck', category: 'Outdoor' },
-  { url: 'pictures/deck-overhead.JPG', alt: 'Deck overhead view', category: 'Outdoor' },
-  { url: 'pictures/cdm-rear-1.jpeg', alt: 'Rear view', category: 'Outdoor' },
-  { url: 'pictures/cdm-rear-2.jpeg', alt: 'Rear exterior view', category: 'Outdoor' },
-  { url: 'pictures/cdm-rear-3.jpeg', alt: 'Rear property view', category: 'Outdoor' },
-  { url: 'pictures/full backyard.png', alt: 'Full backyard view', category: 'Outdoor' },
-  { url: 'pictures/hammock-color-adjusted.jpg', alt: 'Hammock relaxation', category: 'Outdoor' },
+  { url: 'pictures/outdoor/deck/1-deck.jpg', alt: 'Main deck', category: 'Outdoor' },
+  { url: 'pictures/outdoor/deck/2-deck.jpg', alt: 'Deck overhead view', category: 'Outdoor' },
+  { url: 'pictures/outdoor/backyard/1-backyard.jpg', alt: 'Rear view', category: 'Outdoor' },
+  { url: 'pictures/outdoor/backyard/2-backyard.jpg', alt: 'Rear exterior view', category: 'Outdoor' },
+  { url: 'pictures/outdoor/patio-living/1-patio-living.jpg', alt: 'Rear property view', category: 'Outdoor' },
+  { url: 'pictures/outdoor/backyard/3-backyard.jpg', alt: 'Full backyard view', category: 'Outdoor' },
+  { url: 'pictures/outdoor/patio-living/2-patio-living-hammock.jpg', alt: 'Hammock relaxation', category: 'Outdoor' },
   
   // Waterfront & Dock
-  { url: 'pictures/dock-canal.jpg', alt: 'Dock with canal view', category: 'Waterfront' },
-  { url: 'pictures/dock-color-adjusted-landscape.jpg', alt: 'Dock landscape view', category: 'Waterfront' },
-  { url: 'pictures/cdm-cherry-point.JPG', alt: 'Cherry Point waterfront', category: 'Waterfront' },
-  { url: 'pictures/house-creek-color-adjusted-landscape.jpg', alt: 'House and creek view', category: 'Waterfront' },
-  { url: 'pictures/kayaks-color-adjusted.jpg', alt: 'Kayaks at dock', category: 'Waterfront' },
+  { url: 'pictures/outdoor/dock/1-dock.jpg', alt: 'Dock with canal view', category: 'Waterfront' },
+  { url: 'pictures/outdoor/dock/2-dock.jpg', alt: 'Dock landscape view', category: 'Waterfront' },
+  { url: 'pictures/outdoor/beach/3-beach-cherry-grove-point.jpg', alt: 'Cherry Point waterfront', category: 'Waterfront' },
+  { url: 'pictures/outdoor/dock/12-dock-creek-view.jpg', alt: 'House and creek view', category: 'Waterfront' },
+  { url: 'pictures/outdoor/backyard/3-backyard.jpg', alt: 'Kayaks at dock', category: 'Waterfront' },
   
   // Hot Tub & Amenities
-  { url: 'pictures/hottub.jpg', alt: 'Hot tub', category: 'Amenities' },
+  { url: 'pictures/outdoor/hottub/1-hottub.jpg', alt: 'Hot tub', category: 'Amenities' },
   
   // Sunset & Scenic Views
-  { url: 'pictures/cdm-sunset.JPG', alt: 'Sunset view', category: 'Scenic' },
-  { url: 'pictures/cdm-sunsetpier.JPG', alt: 'Sunset at pier', category: 'Scenic' },
+  { url: 'pictures/outdoor/beach/1-beach-sunset.jpg', alt: 'Sunset view', category: 'Scenic' },
+  { url: 'pictures/outdoor/beach/2-beach-pier.jpg', alt: 'Sunset at pier', category: 'Scenic' },
   
   // Additional Features
-  { url: 'pictures/living roomkitchen view-landscape.JPG', alt: 'Living room and kitchen view', category: 'Interior' },
-  { url: 'pictures/first picture.jpg', alt: 'Property feature', category: 'Exterior' },
-  { url: 'pictures/last pic.jpg', alt: 'Property view', category: 'Exterior' },
+  { url: 'pictures/kitchen/12-kitchen.jpg', alt: 'Living room and kitchen view', category: 'Interior' },
+  { url: 'pictures/general/1-general-sign-casadelmare.jpg', alt: 'Property feature', category: 'Exterior' },
+  { url: 'pictures/general/7-general-welcome-book.jpg', alt: 'Property welcome book', category: 'Exterior' },
 ];
 
 export const restaurants = [

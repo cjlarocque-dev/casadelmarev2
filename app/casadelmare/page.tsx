@@ -26,21 +26,21 @@ const bodyFont = Lato({
 });
 
 const galleryImages = [
-  { url: '/pictures/general/01-aerial-1.jpg', alt: 'Aerial view', category: 'Aerial' },
-  { url: '/pictures/general/02-aerial-2.jpg', alt: 'Aerial view', category: 'Aerial' },
-  { url: '/pictures/general/03-aerial-3.jpg', alt: 'Aerial view', category: 'Aerial' },
-  { url: '/pictures/general/04-aerial-4.jpg', alt: 'Aerial view', category: 'Aerial' },
-  { url: '/pictures/general/05-sunset.jpg', alt: 'Sunset', category: 'Sunset' },
-  { url: '/pictures/general/06-sunset-pier.jpg', alt: 'Sunset at pier', category: 'Sunset' },
-  { url: '/pictures/general/07-cherry-point.jpg', alt: 'Cherry Point view', category: 'View' },
-  { url: '/pictures/general/08-front-exterior.jpg', alt: 'Front exterior', category: 'Exterior' },
-  { url: '/pictures/general/09-front-porch.jpg', alt: 'Front porch', category: 'Exterior' },
-  { url: '/pictures/general/10-rear-1.jpg', alt: 'Rear view', category: 'Exterior' },
-  { url: '/pictures/general/11-rear-2.jpg', alt: 'Rear view', category: 'Exterior' },
-  { url: '/pictures/general/12-rear-3.jpg', alt: 'Rear view', category: 'Exterior' },
-  { url: '/pictures/general/13-creek-view.jpg', alt: 'Creek view', category: 'View' },
-  { url: '/pictures/general/14-misc.jpg', alt: 'Property view', category: 'Property' },
-  { url: '/pictures/general/15-misc-2.jpg', alt: 'Property view', category: 'Property' },
+  { url: '/pictures/aerial/1-aerial.jpg', alt: 'Aerial view', category: 'Aerial' },
+  { url: '/pictures/aerial/2-aerial.jpg', alt: 'Aerial view', category: 'Aerial' },
+  { url: '/pictures/aerial/3-aerial.jpg', alt: 'Aerial view', category: 'Aerial' },
+  { url: '/pictures/aerial/4-aerial.jpg', alt: 'Aerial view', category: 'Aerial' },
+  { url: '/pictures/outdoor/beach/1-beach-sunset.jpg', alt: 'Sunset at the beach', category: 'Sunset' },
+  { url: '/pictures/outdoor/beach/2-beach-pier.jpg', alt: 'Cherry Grove Beach pier', category: 'Sunset' },
+  { url: '/pictures/outdoor/beach/3-beach-cherry-grove-point.jpg', alt: 'Cherry Grove Point view', category: 'View' },
+  { url: '/pictures/general/3-general-house-front.jpg', alt: 'Front exterior', category: 'Exterior' },
+  { url: '/pictures/outdoor/front-deck/1-front-deck.jpg', alt: 'Front porch', category: 'Exterior' },
+  { url: '/pictures/outdoor/backyard/1-backyard.jpg', alt: 'Backyard and waterway', category: 'Exterior' },
+  { url: '/pictures/outdoor/backyard/2-backyard.jpg', alt: 'Backyard view', category: 'Exterior' },
+  { url: '/pictures/outdoor/patio-living/1-patio-living.jpg', alt: 'Waterfront patio', category: 'View' },
+  { url: '/pictures/outdoor/dock/12-dock-creek-view.jpg', alt: 'Creek view from the dock', category: 'View' },
+  { url: '/pictures/general/1-general-sign-casadelmare.jpg', alt: 'Casa Del Mare sign', category: 'Property' },
+  { url: '/pictures/bedrooms/master/1-master.jpg', alt: 'Master bedroom', category: 'Property' },
 ];
 
 const faqItems = [
@@ -110,12 +110,12 @@ const featureSections = {
       },
     ],
     imagePaths: [
-      '/pictures/kitchen/01-kitchen.jpg',
-      '/pictures/indoor/dining/01-dining.jpg',
-      '/pictures/indoor/dining/02-dining-table.jpg',
-      '/pictures/indoor/living-room/04-kitchen-view.jpg',
-      '/pictures/general/08-front-exterior.jpg',
-      '/pictures/general/09-front-porch.jpg',
+      '/pictures/kitchen/1-kitchen.jpg',
+      '/pictures/indoor/dining/1-dining.jpg',
+      '/pictures/indoor/dining/2-dining.jpg',
+      '/pictures/kitchen/12-kitchen.jpg',
+      '/pictures/general/3-general-house-front.jpg',
+      '/pictures/outdoor/front-deck/1-front-deck.jpg',
     ],
     imageAlts: [
       'Fully equipped kitchen at Casa Del Mare with granite counters',
@@ -153,12 +153,12 @@ const featureSections = {
       { icon: '◐', title: 'Full Bathrooms', description: 'Three full bathrooms to keep morning routines easy.' },
     ],
     imagePaths: [
-      '/pictures/bedrooms/master/01-master.jpg',
-      '/pictures/bedrooms/master/02-desk.jpg',
-      '/pictures/bedrooms/guest-1/01-turtle-room.jpg',
-      '/pictures/bedrooms/guest-2/01-beige-room.jpg',
-      '/pictures/bedrooms/guest-3/01-sailboat-room.jpg',
-      '/pictures/bedrooms/bunkroom/01-bunkroom.jpg',
+      '/pictures/bedrooms/master/1-master.jpg',
+      '/pictures/bedrooms/master/2-master.jpg',
+      '/pictures/bedrooms/guest-front/1-guest-front.jpg',
+      '/pictures/bedrooms/guest-front-mural/1-guest-front-mural.jpg',
+      '/pictures/bedrooms/guest-ensuite/1-guest-ensuite.jpg',
+      '/pictures/bedrooms/bunkroom/1-bunkroom.jpg',
     ],
     imageAlts: [
       'Master bedroom with king bed',
@@ -184,13 +184,13 @@ const featureSections = {
       { icon: '✳', title: 'Water Activities', description: 'Great setup for kayaking, paddleboarding, and fishing.' },
     ],
     imagePaths: [
-      '/pictures/general/06-sunrise.jpg',
-      '/pictures/outdoor/deck/01-deck.jpg',
-      '/pictures/outdoor/deck/02-overhead.jpg',
-      '/pictures/outdoor/dock/01-dock-canal.jpg',
-      '/pictures/outdoor/dock/02-dock.jpg',
-      '/pictures/outdoor/hottub/01-hottub.jpg',
-      '/pictures/outdoor/backyard/02-hammock.jpg',
+      '/pictures/aerial/24-aerial-sunset.jpg',
+      '/pictures/outdoor/deck/1-deck.jpg',
+      '/pictures/outdoor/deck/2-deck.jpg',
+      '/pictures/outdoor/dock/1-dock.jpg',
+      '/pictures/outdoor/dock/2-dock.jpg',
+      '/pictures/outdoor/hottub/1-hottub.jpg',
+      '/pictures/outdoor/backyard/2-backyard.jpg',
     ],
     imageAlts: [
       'Sunrise view near Casa Del Mare',
@@ -217,12 +217,12 @@ const featureSections = {
       { icon: '◇', title: 'Modern Amenities', description: 'Home-style convenience with upgraded finishes.' },
     ],
     imagePaths: [
-      '/pictures/indoor/living-room/01-living-room.jpg',
-      '/pictures/indoor/dining/01-dining.jpg',
-      '/pictures/indoor/game-room/01-gameroom.jpg',
-      '/pictures/indoor/living-room/02-living-room-alt.jpg',
-      '/pictures/indoor/living-room/03-living-room-detail.jpg',
-      '/pictures/indoor/dining/02-dining-table.jpg',
+      '/pictures/indoor/living-room/1-living-room.jpg',
+      '/pictures/indoor/dining/1-dining.jpg',
+      '/pictures/indoor/game-room/1-game-room.jpg',
+      '/pictures/indoor/living-room/2-living-room.jpg',
+      '/pictures/indoor/living-room/3-living-room-beachhouse.jpg',
+      '/pictures/indoor/dining/2-dining.jpg',
     ],
     imageAlts: [
       'Main indoor living room with seating',
@@ -261,9 +261,9 @@ export default function Home() {
     url: `${siteUrl}/casadelmare`,
     email: property.email,
     image: [
-      `${siteUrl}/pictures/outdoor/dock/01-dock-canal.jpg`,
-      `${siteUrl}/pictures/general/05-sunset.jpg`,
-      `${siteUrl}/pictures/indoor/living-room/01-living-room.jpg`,
+      `${siteUrl}/pictures/outdoor/dock/1-dock.jpg`,
+      `${siteUrl}/pictures/outdoor/beach/1-beach-sunset.jpg`,
+      `${siteUrl}/pictures/indoor/living-room/1-living-room.jpg`,
     ],
     address: {
       '@type': 'PostalAddress',
@@ -366,7 +366,7 @@ export default function Home() {
       <section className="relative overflow-hidden">
         <div className="relative min-h-[92vh]">
           <Image
-            src="/pictures/outdoor/dock/01-dock-canal.jpg"
+            src="/pictures/outdoor/dock/1-dock.jpg"
             alt="Casa Del Mare private dock and waterway view"
             fill
             priority
@@ -698,7 +698,7 @@ export default function Home() {
       <section id="booking" className="relative overflow-hidden bg-[#395066] px-6 py-28 md:py-32">
         <div className="absolute inset-0 opacity-15">
           <Image
-            src="/pictures/general/06-sunset-pier.jpg"
+            src="/pictures/outdoor/beach/2-beach-pier.jpg"
             alt="Sunset near Casa Del Mare"
             fill
             sizes="100vw"

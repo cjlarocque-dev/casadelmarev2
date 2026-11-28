@@ -90,7 +90,7 @@ export default function AvailabilityPage() {
         <section
           className="relative overflow-hidden"
           style={{
-            backgroundImage: 'url(/pictures/general/07-cherry-point.jpg)',
+            backgroundImage: 'url(/pictures/outdoor/beach/3-beach-cherry-grove-point.jpg)',
             backgroundSize: 'cover',
             backgroundPosition: 'center',
           }}

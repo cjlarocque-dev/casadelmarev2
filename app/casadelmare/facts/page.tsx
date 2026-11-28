@@ -175,7 +175,7 @@ export default function FactsPage() {
 
             <div className="mt-10 overflow-hidden rounded-[2rem] border border-[#d7dfe6] shadow-[0_24px_60px_rgba(57,80,102,0.12)]">
               <Image
-                src="/pictures/general/08-front-exterior.jpg"
+                src="/pictures/general/3-general-house-front.jpg"
                 alt="Front exterior of Casa Del Mare raised beach house in North Myrtle Beach"
                 width={1600}
                 height={900}
