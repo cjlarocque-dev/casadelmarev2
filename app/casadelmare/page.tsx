@@ -159,6 +159,7 @@ const featureSections = {
       '/pictures/bedrooms/bunkroom/3-bunkroom-desk.jpg',
       '/pictures/indoor/bathroom-up/4-bathroom-up-shower.jpg',
       '/pictures/bedrooms/guest-ensuite/6-guest-ensuite.jpg',
+      '/pictures/indoor/bathroom-up/1-bathroom-up.jpg',
     ],
     imageAlts: [
       'Master bedroom with king bed',
@@ -169,6 +170,7 @@ const featureSections = {
       'Bunkroom desk area',
       'Upstairs bathroom shower',
       'Guest bedroom ensuite',
+      'Upstairs bathroom',
     ],
     bgColor: 'from-white to-[#f8f1ea]',
     accentColor: 'text-[#b46e53]',
