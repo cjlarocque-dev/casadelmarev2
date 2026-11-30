@@ -2,6 +2,8 @@
 
 import { useEffect, useMemo, useRef, useState } from 'react';
 import Image from 'next/image';
+import type { LightGallery } from 'lightgallery/lightgallery';
+import type { AfterSlideDetail } from 'lightgallery/lg-events';
 
 interface GalleryImage {
   url: string;
@@ -15,8 +17,9 @@ interface ImageGalleryProps {
 
 export default function ImageGallery({ images }: ImageGalleryProps) {
   const lightboxItemsRef = useRef<HTMLDivElement>(null);
-  const lgRef = useRef<any>(null);
-  const [currentIndex, setCurrentIndex] = useState(0);
+  const lgRef = useRef<LightGallery | null>(null);
+  const [selectedIndex, setCurrentIndex] = useState(0);
+  const currentIndex = selectedIndex < images.length ? selectedIndex : 0;
   const imageSignature = useMemo(
     () => images.map((image) => image.url).join('|'),
     [images]
@@ -24,6 +27,11 @@ export default function ImageGallery({ images }: ImageGalleryProps) {
 
   useEffect(() => {
     let cancelled = false;
+    const container = lightboxItemsRef.current;
+    const handleAfterSlide = (event: Event) => {
+      setCurrentIndex((event as CustomEvent<AfterSlideDetail>).detail.index);
+    };
+    container?.addEventListener('lgAfterSlide', handleAfterSlide);
 
     // Load lightgallery dynamically only on client side
     const loadGallery = async () => {
@@ -56,10 +64,7 @@ export default function ImageGallery({ images }: ImageGalleryProps) {
               download: false,
               rotate: false,
             },
-            onSlideItemLoad: (detail: any) => {
-              setCurrentIndex(detail.index);
-            },
-          } as any);
+          });
 
           lgRef.current = instance;
         }
@@ -72,6 +77,7 @@ export default function ImageGallery({ images }: ImageGalleryProps) {
 
     return () => {
       cancelled = true;
+      container?.removeEventListener('lgAfterSlide', handleAfterSlide);
       if (lgRef.current) {
         lgRef.current.destroy();
         lgRef.current = null;
@@ -79,22 +85,16 @@ export default function ImageGallery({ images }: ImageGalleryProps) {
     };
   }, [imageSignature]);
 
-  useEffect(() => {
-    if (currentIndex >= images.length) {
-      setCurrentIndex(0);
-    }
-  }, [images.length, currentIndex]);
-
   const handleThumbnailClick = (index: number) => {
     setCurrentIndex(index);
   };
 
   const handlePreviousImage = () => {
-    setCurrentIndex((prevIndex) => (prevIndex - 1 + images.length) % images.length);
+    setCurrentIndex((currentIndex - 1 + images.length) % images.length);
   };
 
   const handleNextImage = () => {
-    setCurrentIndex((prevIndex) => (prevIndex + 1) % images.length);
+    setCurrentIndex((currentIndex + 1) % images.length);
   };
 
   const toPictureSrc = (url: string) => `/pictures/${url.replace(/^\/?pictures\//, '')}`;

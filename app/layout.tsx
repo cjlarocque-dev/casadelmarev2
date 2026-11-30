@@ -42,7 +42,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           }}
         />
         <noscript>
+          {/* Tracking pixels require a direct, unoptimized request. */}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
+            alt=""
             height="1"
             width="1"
             style={{ display: "none" }}

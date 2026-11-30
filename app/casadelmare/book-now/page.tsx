@@ -48,8 +48,8 @@ export default function BookNowPage() {
   const lastTrackedRef = useRef<{ key: string; timestamp: number }>({ key: '', timestamp: 0 });
 
   useEffect(() => {
-    if ((window as any).OwnerRezWidgets) {
-      (window as any).OwnerRezWidgets.loadWidgets();
+    if (window.OwnerRezWidgets) {
+      window.OwnerRezWidgets.loadWidgets();
       return;
     }
 
@@ -57,8 +57,8 @@ export default function BookNowPage() {
     script.src = 'https://app.ownerrez.com/widget.js';
     script.async = true;
     script.onload = () => {
-      if ((window as any).OwnerRezWidgets) {
-        (window as any).OwnerRezWidgets.loadWidgets();
+      if (window.OwnerRezWidgets) {
+        window.OwnerRezWidgets.loadWidgets();
       }
     };
     document.body.appendChild(script);

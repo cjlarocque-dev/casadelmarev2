@@ -914,14 +914,33 @@ export default function Home() {
             >
               {property.email}
             </a>
-            <a
-              href="https://www.facebook.com/61575476859001/"
-              target="_blank"
-              rel="noreferrer"
-              className="mt-2 block text-sm leading-7 text-slate-600 transition hover:text-[#395066]"
-            >
-              Facebook
-            </a>
+            <p className="mt-4 text-sm leading-7 text-slate-600">Connect with us on social media</p>
+            <div className="mt-2 flex gap-3">
+              <a
+                href="https://www.facebook.com/61575476859001/"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="Facebook (opens in a new tab)"
+                className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-[#d7dfe6] text-slate-600 transition hover:bg-[#395066] hover:text-white"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" className="h-5 w-5" aria-hidden="true">
+                  <path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047v-2.66c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.236 2.686.236v2.971h-1.513c-1.49 0-1.956.931-1.956 1.887v2.263h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073Z" />
+                </svg>
+              </a>
+              <a
+                href="https://www.instagram.com/casadelmare.nmb/"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="Instagram (opens in a new tab)"
+                className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-[#d7dfe6] text-slate-600 transition hover:bg-[#395066] hover:text-white"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="h-5 w-5" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                </svg>
+              </a>
+            </div>
           </div>
         </div>
 
