@@ -119,7 +119,7 @@ export default function ImageGallery({ images }: ImageGalleryProps) {
   return (
     <div className="mb-12">
       {/* Hidden lightbox source list */}
-      <div ref={lightboxItemsRef} className="hidden">
+      <div ref={lightboxItemsRef} className="hidden h-0 w-0 overflow-hidden">
         {images.map((photo, index) => (
           <a
             key={index}
