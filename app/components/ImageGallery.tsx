@@ -119,7 +119,7 @@ export default function ImageGallery({ images }: ImageGalleryProps) {
   return (
     <div className="mb-12">
       {/* Hidden lightbox source list */}
-      <div ref={lightboxItemsRef} className="hidden h-0 w-0 overflow-hidden">
+      <div ref={lightboxItemsRef} className="hidden h-0 w-0 overflow-hidden absolute">
         {images.map((photo, index) => (
           <a
             key={index}
@@ -133,8 +133,8 @@ export default function ImageGallery({ images }: ImageGalleryProps) {
       </div>
 
       {/* Main image controlled by thumbnail state */}
-      <div className="relative">
-        <button type="button" onClick={handleMainImageClick} className="w-full text-left">
+      <div className="relative w-full">
+        <button type="button" onClick={handleMainImageClick} className="w-full text-left block">
           <Image
             src={currentImageSrc}
             alt={currentImage.alt}
@@ -168,7 +168,7 @@ export default function ImageGallery({ images }: ImageGalleryProps) {
       </div>
 
       {/* Carousel Thumbnails */}
-      <div className="mt-6 flex gap-2 overflow-x-auto pb-2">
+      <div className="mt-6 flex gap-2 overflow-x-auto pb-2 min-h-fit">
         {images.map((photo, index) => (
           <button
             key={index}
@@ -178,6 +178,7 @@ export default function ImageGallery({ images }: ImageGalleryProps) {
                 ? 'border-blue-500 opacity-100 scale-105'
                 : 'border-gray-300 opacity-60 hover:opacity-100'
             }`}
+            type="button"
           >
             <Image
               src={toPictureSrc(photo.url)}
