@@ -925,7 +925,7 @@ export default function Home() {
       </section>
 
       <footer id="contact" className="border-t border-[#d7dfe6] bg-[#f7f4ef] px-6 py-16">
-        <div className="mx-auto grid max-w-7xl gap-12 md:grid-cols-4">
+        <div className="mx-auto grid max-w-7xl gap-12 md:grid-cols-3">
           <div>
             <h3 className={`${headlineFont.className} text-3xl text-[#395066]`}>Casa Del Mare</h3>
             <p className="mt-4 max-w-sm text-sm leading-7 text-slate-600">
@@ -968,26 +968,6 @@ export default function Home() {
               <li>
                 <a href="/casadelmare/book-now" className="transition hover:text-[#395066]">
                   Book Direct
-                </a>
-              </li>
-            </ul>
-          </div>
-
-          <div>
-            <h4
-              className={`${headlineFont.className} text-sm uppercase tracking-[0.22em] text-[#b46e53]`}
-            >
-              Legal
-            </h4>
-            <ul className="mt-4 space-y-3 text-sm text-slate-600">
-              <li>
-                <a href="https://www.ownerrez.com" target="_blank" rel="noreferrer" className="transition hover:text-[#395066]">
-                  Terms of Service
-                </a>
-              </li>
-              <li>
-                <a href="#contact" className="transition hover:text-[#395066]">
-                  Contact Us
                 </a>
               </li>
             </ul>
