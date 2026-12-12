@@ -448,6 +448,7 @@ export default function Home() {
     description: 'Family-owned vacation rental with 5 bedrooms, 3 bathrooms, waterfront access and beach proximity in North Myrtle Beach',
     url: `${siteUrl}/casadelmare`,
     email: property.email,
+    logo: `${siteUrl}/casadelmare-logo.png`,
     image: `${siteUrl}/pictures/general/4-general-house-front.jpg`,
     address: {
       '@type': 'PostalAddress',
