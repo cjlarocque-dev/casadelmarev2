@@ -5,6 +5,7 @@ import BedroomsSection from '@/app/components/BedroomsSection';
 import { HotDealModalServer } from '@/app/components/HotDealModalServer';
 import ImageGallery from '@/app/components/ImageGallery';
 import MobileMenu from '@/app/components/MobileMenu';
+import { WebMCPToolsRegistration } from '@/app/components/WebMCPToolsRegistration';
 import {
   amenities,
   attractions,
@@ -482,6 +483,24 @@ export default function Home() {
       },
     ],
   };
+  const breadcrumbSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      {
+        '@type': 'ListItem',
+        position: 1,
+        name: 'Home',
+        item: siteUrl,
+      },
+      {
+        '@type': 'ListItem',
+        position: 2,
+        name: 'Casa Del Mare',
+        item: `${siteUrl}/casadelmare`,
+      },
+    ],
+  };
 
   return (
     <div className={`${bodyFont.className} min-h-screen bg-[#f7f4ef] text-slate-800`}>
@@ -499,6 +518,12 @@ export default function Home() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
       />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
+
+      <WebMCPToolsRegistration />
 
       <header className="sticky top-0 z-[120] border-b border-[#d7dfe6]/60 bg-[#f7f4ef]/90 backdrop-blur-xl">
         <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">

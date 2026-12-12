@@ -1,0 +1,25 @@
+{
+  "name": "Casa Del Mare Vacation Rental",
+  "version": "1.0.0",
+  "description": "5-bedroom, 3-bathroom beachfront vacation rental in North Myrtle Beach, SC with Intracoastal Waterway access and private dock",
+  "homepage": "https://www.familybeachtrips.com/casadelmare",
+  "mcp": {
+    "type": "web",
+    "url": "https://www.familybeachtrips.com"
+  },
+  "capabilities": [
+    "web_content",
+    "structured_data",
+    "availability_information",
+    "booking_inquiries",
+    "property_information",
+    "guest_reviews",
+    "image_gallery"
+  ],
+  "contact": {
+    "email": "familybeachtripsusa@gmail.com",
+    "url": "https://www.familybeachtrips.com/casadelmare"
+  },
+  "published": "2025-12-01",
+  "schema_version": "sep-1649"
+}
