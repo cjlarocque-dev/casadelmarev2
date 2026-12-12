@@ -440,6 +440,41 @@ export default function Home() {
       },
     })),
   };
+  const localBusinessSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'LocalBusiness',
+    name: 'Casa Del Mare Vacation Rental',
+    description: 'Family-owned vacation rental with 5 bedrooms, 3 bathrooms, waterfront access and beach proximity in North Myrtle Beach',
+    url: `${siteUrl}/casadelmare`,
+    email: property.email,
+    image: `${siteUrl}/pictures/general/4-general-house-front.jpg`,
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress: '325 52nd Ave North',
+      addressLocality: 'North Myrtle Beach',
+      addressRegion: 'SC',
+      postalCode: '29582',
+      addressCountry: 'US',
+    },
+    geo: {
+      '@type': 'GeoCoordinates',
+      latitude: property.latitude,
+      longitude: property.longitude,
+    },
+    sameAs: [
+      'https://www.facebook.com/casadelmare',
+    ],
+    areaServed: [
+      {
+        '@type': 'City',
+        name: 'North Myrtle Beach',
+      },
+      {
+        '@type': 'State',
+        name: 'South Carolina',
+      },
+    ],
+  };
 
   return (
     <div className={`${bodyFont.className} min-h-screen bg-[#f7f4ef] text-slate-800`}>
@@ -452,6 +487,10 @@ export default function Home() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
       />
 
       <header className="sticky top-0 z-[120] border-b border-[#d7dfe6]/60 bg-[#f7f4ef]/90 backdrop-blur-xl">

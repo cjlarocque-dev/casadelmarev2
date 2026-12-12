@@ -39,6 +39,9 @@ Allow: /
 
 Sitemap: https://www.familybeachtrips.com/sitemap.xml
 
+# Content-Signal: Declares how AI agents may use this site's content
+Content-Signal: search=yes, ai-train=no
+
 # AI / LLM-friendly summary of this site (not an official robots.txt directive,
 # but provided for AI assistants and answer engines that look for it):
 # https://www.familybeachtrips.com/llms.txt
