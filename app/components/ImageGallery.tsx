@@ -193,8 +193,8 @@ export default function ImageGallery({ images }: ImageGalleryProps) {
         ))}
       </div>
 
-      {/* Image Counter */}
-      <div className="mt-4 text-center text-gray-600">
+      {/* Image Counter - Hidden to avoid lightgallery positioning issues */}
+      <div className="mt-4 text-center text-gray-600 hidden">
         <p className="text-sm">
           {currentIndex + 1} / {images.length}
         </p>
