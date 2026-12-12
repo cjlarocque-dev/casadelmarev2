@@ -5,6 +5,10 @@ import Image from 'next/image';
 import type { LightGallery } from 'lightgallery/lightgallery';
 import type { AfterSlideDetail } from 'lightgallery/lg-events';
 
+import 'lightgallery/css/lightgallery.css';
+import 'lightgallery/css/lg-thumbnail.css';
+import 'lightgallery/css/lg-zoom.css';
+
 interface GalleryImage {
   url: string;
   alt: string;
@@ -43,15 +47,6 @@ export default function ImageGallery({ images }: ImageGalleryProps) {
         const lightGallery = (await import('lightgallery')).default;
         const lgThumbnail = (await import('lightgallery/plugins/thumbnail')).default;
         const lgZoom = (await import('lightgallery/plugins/zoom')).default;
-        
-        // Load CSS via link tags instead of imports
-        if (!document.querySelector('[data-lightgallery-css]')) {
-          const link = document.createElement('link');
-          link.rel = 'stylesheet';
-          link.href = 'https://cdnjs.cloudflare.com/ajax/libs/lightgallery/2.7.0/lightgallery.min.css';
-          link.setAttribute('data-lightgallery-css', 'main');
-          document.head.appendChild(link);
-        }
 
         if (lightboxItemsRef.current && imageSignature.length > 0 && !cancelled) {
           const instance = lightGallery(lightboxItemsRef.current, {
@@ -193,8 +188,8 @@ export default function ImageGallery({ images }: ImageGalleryProps) {
         ))}
       </div>
 
-      {/* Image Counter - Hidden to avoid lightgallery positioning issues */}
-      <div className="mt-4 text-center text-gray-600 hidden">
+      {/* Image Counter */}
+      <div className="mt-4 text-center text-gray-600">
         <p className="text-sm">
           {currentIndex + 1} / {images.length}
         </p>
