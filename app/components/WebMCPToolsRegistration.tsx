@@ -2,6 +2,17 @@
 
 import { useEffect } from 'react';
 
+interface ModelContextTool {
+  name: string;
+  description: string;
+  inputSchema: Record<string, unknown>;
+  execute: (input: never) => Promise<unknown>;
+}
+
+interface ModelContext {
+  registerTool: (tool: ModelContextTool) => void;
+}
+
 export function WebMCPToolsRegistration() {
   useEffect(() => {
     if (!('modelContext' in navigator)) {
@@ -9,7 +20,7 @@ export function WebMCPToolsRegistration() {
       return;
     }
 
-    const modelContext = (navigator as any).modelContext;
+    const modelContext = (navigator as Navigator & { modelContext: ModelContext }).modelContext;
 
     // Register "Check Availability" tool
     modelContext.registerTool({
