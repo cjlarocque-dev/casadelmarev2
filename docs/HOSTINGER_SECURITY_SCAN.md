@@ -56,6 +56,22 @@ The workflow at `.github/workflows/hostinger-security-scan.yml` runs daily
   labeled `security, hostinger-scan` with the details.
 - If everything is clear, it closes that issue automatically.
 
+## Related: code & dependency vulnerability scanning
+
+This covers the hosting/server-side malware scanner. The app's own code and
+dependencies are additionally covered by:
+
+- **Dependabot** (`.github/dependabot.yml`) — weekly alerts/PRs for
+  vulnerable npm packages and GitHub Actions.
+- **`npm audit` workflow** (`.github/workflows/dependency-audit.yml`) — runs
+  on every push/PR to `main` and weekly; fails on high/critical severity.
+- **CodeQL** (`.github/workflows/codeql.yml`) — static analysis for security
+  bugs in the JavaScript/TypeScript source, on every push/PR to `main` and
+  weekly.
+
+Findings from these show up under the repo's **Security** tab (Dependabot
+alerts, code scanning alerts) and as failing checks on pull requests.
+
 ## Running it locally
 
 ```bash
