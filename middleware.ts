@@ -37,7 +37,7 @@ Casa Del Mare ("House by the Sea") is a family-owned vacation rental on the Intr
 
 ## Property Details
 
-- **Address**: 325 52nd Ave North, North Myrtle Beach, SC 29582
+- **Address**: Beautiful Cherry Grove Beach section of North Myrtle Beach, SC 29582
 - **Bedrooms**: 5 | **Bathrooms**: 3 | **Max Guests**: 14
 - **Beach Distance**: Less than 5-minute walk to Cherry Grove Beach
 - **Waterfront**: Direct Intracoastal Waterway access with private dock

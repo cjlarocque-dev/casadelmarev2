@@ -7,7 +7,7 @@ export const property = {
   bathrooms: 3,
   maxGuests: 14,
   beachDistance: '< 5 min walk',
-  address: '325 52nd Ave North, North Myrtle Beach, SC 29582',
+  address: 'Cherry Grove Beach section of North Myrtle Beach, SC 29582',
   latitude: 33.8261,
   longitude: -78.6711,
   email: 'familybeachtripsusa@gmail.com',

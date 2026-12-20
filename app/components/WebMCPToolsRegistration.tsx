@@ -136,7 +136,7 @@ export function WebMCPToolsRegistration() {
           policies:
             'Check-in: 4 PM, Check-out: 10 AM (ET). Minimum 2-night stay. No pets. Smoking/vaping outside only. 5 bedrooms, 3 bathrooms, sleeps up to 14 guests.',
           location:
-            '325 52nd Ave North, North Myrtle Beach, SC 29582. Less than 5-minute walk to Cherry Grove Beach with direct Intracoastal Waterway access and private dock.',
+            'Located in the beautiful Cherry Grove Beach section of North Myrtle Beach, SC 29582. Less than 5-minute walk to Cherry Grove Beach with direct Intracoastal Waterway access and private dock.',
           bedrooms:
             '5 bedrooms including master suite, guest ensuite, guest front with mural, and bunk room. 3 full bathrooms.',
           contact: 'Email: familybeachtripsusa@gmail.com | Facebook: https://www.facebook.com/61575476859001/ | Instagram: https://www.instagram.com/casadelmare.nmb/',

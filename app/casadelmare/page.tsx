@@ -186,7 +186,7 @@ const faqItems = [
   },
   {
     question: 'Where is Casa Del Mare located?',
-    answer: 'Casa Del Mare is located at 325 52nd Ave North, North Myrtle Beach, SC 29582.',
+    answer: 'Casa Del Mare is located in the beautiful Cherry Grove Beach section of North Myrtle Beach, SC 29582.',
   },
 ];
 
@@ -399,8 +399,7 @@ export default function Home() {
     ],
     address: {
       '@type': 'PostalAddress',
-      streetAddress: '325 52nd Ave North',
-      addressLocality: 'North Myrtle Beach',
+      addressLocality: 'Cherry Grove Beach, North Myrtle Beach',
       addressRegion: 'SC',
       postalCode: '29582',
       addressCountry: 'US',
@@ -452,8 +451,7 @@ export default function Home() {
     image: `${siteUrl}/pictures/general/4-general-house-front.jpg`,
     address: {
       '@type': 'PostalAddress',
-      streetAddress: '325 52nd Ave North',
-      addressLocality: 'North Myrtle Beach',
+      addressLocality: 'Cherry Grove Beach, North Myrtle Beach',
       addressRegion: 'SC',
       postalCode: '29582',
       addressCountry: 'US',
