@@ -836,12 +836,14 @@ export default function Home() {
           </div>
 
           <div className="grid gap-6 lg:grid-cols-2">
-            {[
-              { title: 'Restaurants & Dining', items: restaurants, tone: 'bg-white' },
-              { title: 'Beach Activities', items: beachActivities, tone: 'bg-[#fbefe3]' },
-              { title: 'Attractions', items: attractions, tone: 'bg-[#fbefe3]' },
-              { title: 'Nature & Wildlife', items: natureWildlife, tone: 'bg-white' },
-            ].map((group) => (
+            {(
+              [
+                { title: 'Restaurants & Dining', items: restaurants, tone: 'bg-white' },
+                { title: 'Beach Activities', items: beachActivities, tone: 'bg-[#fbefe3]' },
+                { title: 'Attractions', items: attractions, tone: 'bg-[#fbefe3]' },
+                { title: 'Nature & Wildlife', items: natureWildlife, tone: 'bg-white' },
+              ] as { title: string; items: { name: string; description: string; url?: string }[]; tone: string }[]
+            ).map((group) => (
               <article
                 key={group.title}
                 className={`rounded-[2rem] p-8 shadow-[0_18px_45px_rgba(57,80,102,0.06)] ${group.tone}`}
@@ -856,7 +858,18 @@ export default function Home() {
                       className="rounded-[1.4rem] border border-white/60 bg-white/70 p-5"
                     >
                       <h4 className={`${headlineFont.className} text-xl text-[#395066]`}>
-                        {item.name}
+                        {item.url ? (
+                          <a
+                            href={item.url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="underline decoration-[#b46e53]/50 underline-offset-4 hover:text-[#b46e53]"
+                          >
+                            {item.name}
+                          </a>
+                        ) : (
+                          item.name
+                        )}
                       </h4>
                       <p className="mt-2 text-sm leading-7 text-slate-600">{item.description}</p>
                     </div>

@@ -132,30 +132,42 @@ export const restaurants = [
   {
     name: '21 Main Prime Steakhouse',
     description: 'Seafood & dry-aged beef served in a gracious Southern setting within North Beach Plantation resort.',
+    url: 'https://21mainatnorthbeach.com/',
   },
   {
     name: 'Hamburger Joe\'s',
     description: 'Down-to-earth outpost serving hamburgers & other classic diner fare with homemade sauces.',
+    url: 'https://www.hamburgerjoes.com/',
   },
   {
     name: 'Sea Captain\'s House',
     description: 'Oceanfront dining featuring fresh seafood and coastal cuisine with stunning ocean views.',
-  },
-  {
-    name: 'Verandas',
-    description: 'Fine dining offering innovative American cuisine and an extensive wine selection in an elegant atmosphere.',
+    url: 'https://www.seacaptains.com/',
   },
   {
     name: 'Croissants Bisté & Café',
     description: 'French-inspired bistro serving fresh seafood, steaks, and seasonal dishes with European flair.',
+    url: 'https://croissants.net/',
   },
   {
     name: 'Local On the Water',
     description: 'Lively venue featuring seafood fare, burgers and cocktails, plus seating with waterway views.',
+    url: 'https://localonthewater.com/',
   },
   {
     name: 'Boardwalk Billy\'s NMB',
     description: 'Waterfront restaurant offering live music daily along with ribs, seafood, sushi & Happy Hour.',
+    url: 'https://boardwalkbillysnmb.com/',
+  },
+  {
+    name: 'Blue Drum Waterfront',
+    description: 'Waterfront restaurant and bar serving fresh seafood and coastal favorites with scenic Intracoastal views.',
+    url: 'https://bluedrumwaterfront.com/',
+  },
+  {
+    name: 'Johnny D\'s Waffles',
+    description: 'Local favorite for waffles and breakfast fare, serving up a laid-back North Myrtle Beach morning tradition.',
+    url: 'https://www.johnnydswaffles.com/',
   },
 ];
 
