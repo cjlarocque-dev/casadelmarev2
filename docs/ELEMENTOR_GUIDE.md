@@ -178,7 +178,7 @@ Every button should link to your booking page:
 1. Drag **Button** widget
 2. Enter text: "Book Now" or similar
 3. Right panel → **Link**:
-   - URL: Your Vacasa booking page or custom booking form URL
+   - URL: Your OwnerRez booking page or custom booking form URL
    - Open in new tab: Yes (usually good for external links)
 4. **Style** tab:
    - Color: Auto-uses orange accent color

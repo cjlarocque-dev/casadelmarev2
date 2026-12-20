@@ -66,7 +66,7 @@ export const hostStory = [
   'Welcome to Casa Del Mare — "House by the Sea." Inspired by our Italian heritage and love for the ocean, our home reflects what matters most to us: family, connection, and time spent together.',
   'We grew up surrounded by shared meals, laughter, and strong family values, and those traditions continue to shape who we are today. Family vacations have always been a special time for us to slow down, reconnect, and enjoy life\'s simple moments.',
   'Casa Del Mare is our way of sharing that experience — a place to relax, unwind, and create lasting memories in North Myrtle Beach.',
-  'While professionally managed by Vacasa for a seamless stay, the heart of this home comes from our family.',
+  'We self-manage Casa Del Mare to ensure every detail is cared for personally, so the heart of this home comes from our family.',
   'We\'re so glad you\'re here and hope your time at Casa Del Mare is truly special.',
 ];
 
