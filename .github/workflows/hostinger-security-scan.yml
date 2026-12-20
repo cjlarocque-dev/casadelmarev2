@@ -1,0 +1,97 @@
+name: Hostinger security scan check
+
+on:
+  schedule:
+    # Daily at 13:00 UTC
+    - cron: '0 13 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Query Hostinger malware scan results
+        id: scan
+        env:
+          HOSTINGER_API_TOKEN: ${{ secrets.HOSTINGER_API_TOKEN }}
+          HOSTINGER_USERNAME: ${{ secrets.HOSTINGER_USERNAME }}
+        run: node scripts/check-hostinger-security.mjs
+        continue-on-error: true
+
+      - name: Open or update tracking issue
+        if: steps.scan.outputs.has_findings == 'true'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const title = 'Hostinger security scan: unresolved detections';
+            const body = [
+              `Hostinger's malware scanner reported **${{ steps.scan.outputs.findings_count }}** unresolved detection(s) as of ${new Date().toISOString()}.`,
+              '',
+              '${{ steps.scan.outputs.findings_summary }}',
+              '',
+              'These have not been auto-quarantined or cleaned. Review them in hPanel under Hosting > Security > Malware Scanner, or via the Hostinger API.',
+            ].join('\n');
+
+            const { data: existing } = await github.rest.issues.listForRepo({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              state: 'open',
+              labels: 'security,hostinger-scan',
+            });
+
+            if (existing.length > 0) {
+              await github.rest.issues.update({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: existing[0].number,
+                body,
+              });
+            } else {
+              await github.rest.issues.create({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                title,
+                body,
+                labels: ['security', 'hostinger-scan'],
+              });
+            }
+
+      - name: Close tracking issue if resolved
+        if: steps.scan.outputs.has_findings == 'false'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const { data: existing } = await github.rest.issues.listForRepo({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              state: 'open',
+              labels: 'security,hostinger-scan',
+            });
+
+            for (const issue of existing) {
+              await github.rest.issues.update({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: issue.number,
+                state: 'closed',
+              });
+              await github.rest.issues.createComment({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: issue.number,
+                body: 'Hostinger scan is clear again \u2014 closing.',
+              });
+            }
+
+      - name: Fail job if the scan check errored
+        if: steps.scan.outcome == 'failure'
+        run: exit 1
