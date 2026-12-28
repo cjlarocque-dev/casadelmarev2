@@ -31,7 +31,7 @@ jobs:
 
       - name: Open or update tracking issue
         if: steps.scan.outputs.has_findings == 'true'
-        uses: actions/github-script@v7
+        uses: actions/github-script@v9
         env:
           MALWARE_COUNT: ${{ steps.scan.outputs.malware_count }}
           VULNERABILITY_COUNT: ${{ steps.scan.outputs.vulnerability_count }}
@@ -74,7 +74,7 @@ jobs:
 
       - name: Close tracking issue if resolved
         if: steps.scan.outputs.has_findings == 'false'
-        uses: actions/github-script@v7
+        uses: actions/github-script@v9
         with:
           script: |
             const { data: existing } = await github.rest.issues.listForRepo({
