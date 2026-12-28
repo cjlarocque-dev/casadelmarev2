@@ -32,13 +32,17 @@ jobs:
       - name: Open or update tracking issue
         if: steps.scan.outputs.has_findings == 'true'
         uses: actions/github-script@v7
+        env:
+          MALWARE_COUNT: ${{ steps.scan.outputs.malware_count }}
+          VULNERABILITY_COUNT: ${{ steps.scan.outputs.vulnerability_count }}
+          FINDINGS_SUMMARY: ${{ steps.scan.outputs.findings_summary }}
         with:
           script: |
             const title = 'Hostinger security scan: unresolved findings';
             const body = [
-              `Hostinger reported **${{ steps.scan.outputs.malware_count }}** unresolved malware detection(s) and **${{ steps.scan.outputs.vulnerability_count }}** Node.js dependency vulnerabilit(y/ies) as of ${new Date().toISOString()}.`,
+              `Hostinger reported **${process.env.MALWARE_COUNT}** unresolved malware detection(s) and **${process.env.VULNERABILITY_COUNT}** Node.js dependency vulnerabilit(y/ies) as of ${new Date().toISOString()}.`,
               '',
-              '${{ steps.scan.outputs.findings_summary }}',
+              process.env.FINDINGS_SUMMARY || '',
               '',
               'Malware detections: review in hPanel under Hosting > Security > Malware Scanner.',
               'Node.js vulnerabilities: patchable ones are auto-submitted as a GitHub PR by Hostinger (requires its GitHub App to have write access to this repo); others need a manual package update.',
