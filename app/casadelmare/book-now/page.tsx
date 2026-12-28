@@ -218,43 +218,41 @@ export default function BookNowPage() {
       </header>
 
       <main>
-        <section
-          className="relative overflow-hidden"
-          style={{
-            backgroundImage: 'url(/pictures/outdoor/beach/1-beach-sunset.jpg)',
-            backgroundSize: 'cover',
-            backgroundPosition: 'center',
-          }}
-        >
-          <div className="absolute inset-0 bg-gradient-to-r from-[#233240]/82 via-[#395066]/56 to-[#b46e53]/34" />
-          <div className="relative mx-auto max-w-7xl px-6 py-24 md:py-32">
-            <div className="max-w-3xl text-white">
-              <p className="text-sm uppercase tracking-[0.35em] text-[#eedccd]">
-                Direct Booking · Secure Inquiry
-              </p>
-              <h1 className={`${headlineFont.className} mt-5 text-5xl leading-tight md:text-7xl`}>
-                Book Your Stay
-              </h1>
-              <p className="mt-6 text-xl leading-relaxed text-white/90 md:text-2xl">
-                Reserve Casa Del Mare for your next beach getaway with a direct booking experience
-                designed to feel warm, simple, and secure.
-              </p>
-              <p className="mt-5 text-base leading-7 text-white/85 md:text-lg">
-                Need dates first?{' '}
-                <a
-                  href="/casadelmare/availability"
-                  className="underline underline-offset-4 transition hover:text-[#eedccd]"
-                >
-                  Check current vacation rental availability
-                </a>
-                .
-              </p>
+        <section className="px-4 pt-10 pb-16 md:px-8 md:pt-14 md:pb-24">
+          <div className="mx-auto grid max-w-7xl items-stretch gap-8 lg:grid-cols-2">
+            <div
+              className="relative min-h-[420px] overflow-hidden rounded-[2rem] lg:min-h-[640px]"
+              style={{
+                backgroundImage: 'url(/pictures/outdoor/beach/1-beach-sunset.jpg)',
+                backgroundSize: 'cover',
+                backgroundPosition: 'center',
+              }}
+            >
+              <div className="absolute inset-0 bg-gradient-to-r from-[#233240]/82 via-[#395066]/56 to-[#b46e53]/34" />
+              <div className="relative flex h-full flex-col justify-center p-8 text-white md:p-12">
+                <p className="text-sm uppercase tracking-[0.35em] text-[#eedccd]">
+                  Direct Booking · Secure Inquiry
+                </p>
+                <h1 className={`${headlineFont.className} mt-5 text-5xl leading-tight md:text-6xl`}>
+                  Book Your Stay
+                </h1>
+                <p className="mt-6 text-xl leading-relaxed text-white/90 md:text-2xl">
+                  Reserve Casa Del Mare for your next beach getaway with a direct booking experience
+                  designed to feel warm, simple, and secure.
+                </p>
+                <p className="mt-5 text-base leading-7 text-white/85 md:text-lg">
+                  Need dates first?{' '}
+                  <a
+                    href="/casadelmare/availability"
+                    className="underline underline-offset-4 transition hover:text-[#eedccd]"
+                  >
+                    Check current vacation rental availability
+                  </a>
+                  .
+                </p>
+              </div>
             </div>
-          </div>
-        </section>
 
-        <section className="px-4 py-16 md:px-8 md:py-24">
-          <div className="mx-auto max-w-5xl">
             <div
               ref={ownerRezContainerRef}
               className="rounded-[2rem] border border-[#d7dfe6] bg-white/95 p-8 shadow-[0_24px_60px_rgba(57,80,102,0.14)] backdrop-blur-sm md:p-12"
@@ -280,8 +278,12 @@ export default function BookNowPage() {
                 />
               </div>
             </div>
+          </div>
+        </section>
 
-            <div className="mt-12 grid gap-6 md:grid-cols-3">
+        <section className="px-4 pb-16 md:px-8 md:pb-24">
+          <div className="mx-auto max-w-5xl">
+            <div className="grid gap-6 md:grid-cols-3">
               {featureCards.map((card) => (
                 <div
                   key={card.title}
