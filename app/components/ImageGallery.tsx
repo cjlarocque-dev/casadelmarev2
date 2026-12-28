@@ -119,6 +119,7 @@ export default function ImageGallery({ images }: ImageGalleryProps) {
           <a
             key={index}
             href={toPictureSrc(photo.url)}
+            data-thumb={toPictureSrc(photo.url)}
             data-lg-size="1280-720"
             data-index={index}
           >
