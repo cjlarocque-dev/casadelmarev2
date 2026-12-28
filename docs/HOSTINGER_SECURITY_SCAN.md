@@ -24,6 +24,22 @@ it manually — either let the scanner finish its job, or go into hPanel
 (**Hosting → Security → Malware Scanner**) to review/remove the file
 yourself.
 
+Hostinger also runs a separate scanner for **Node.js hosting** that checks
+installed npm packages against known CVE/GHSA advisories:
+
+- `GET /api/hosting/v1/accounts/{username}/websites/{domain}/nodejs/vulnerabilities`
+  — list of findings with package name, installed/fix version, severity,
+  CVSS score, CVE/CWE IDs, and whether it's patchable
+- `POST .../nodejs/vulnerabilities/patch` — **this one does fix things**: it
+  asks Hostinger to open a GitHub pull request that bumps the affected
+  package(s) to the fixed version
+
+Auto-patching only works if the **Hostinger GitHub App has write access to
+this repo** (hPanel → your website → **Git**). That's a one-time manual
+connection in hPanel — it can't be granted via API token alone. If it isn't
+connected, the patch call fails gracefully and the script just reports the
+findings instead.
+
 ## Setup
 
 ### 1. Create a Hostinger API token
@@ -45,6 +61,7 @@ In GitHub: **Settings → Secrets and variables → Actions → New repository s
 |---|---|
 | `HOSTINGER_API_TOKEN` | The token from step 1 |
 | `HOSTINGER_USERNAME` | The username from step 2 |
+| `HOSTINGER_DOMAIN` | The website domain to check for Node.js CVE vulnerabilities (e.g. `familybeachtrips.com`) |
 
 ### 4. Done
 
@@ -55,6 +72,9 @@ The workflow at `.github/workflows/hostinger-security-scan.yml` runs daily
 - If unresolved detections are found, it opens/updates a GitHub issue
   labeled `security, hostinger-scan` with the details.
 - If everything is clear, it closes that issue automatically.
+- If `HOSTINGER_DOMAIN` is set, it also checks Node.js package
+  vulnerabilities and (when the GitHub App connection above is in place)
+  attempts to auto-patch anything marked patchable.
 
 ## Related: code & dependency vulnerability scanning
 
@@ -75,7 +95,8 @@ alerts, code scanning alerts) and as failing checks on pull requests.
 ## Running it locally
 
 ```bash
-HOSTINGER_API_TOKEN=xxx HOSTINGER_USERNAME=u123456789 node scripts/check-hostinger-security.mjs
+HOSTINGER_API_TOKEN=xxx HOSTINGER_USERNAME=u123456789 HOSTINGER_DOMAIN=familybeachtrips.com \
+  HOSTINGER_AUTO_PATCH=true node scripts/check-hostinger-security.mjs
 ```
 
 Exits with a non-zero status if unresolved detections exist.
